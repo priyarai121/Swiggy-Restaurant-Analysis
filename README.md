@@ -68,16 +68,16 @@ The cleaned data was used to answer questions related to:
 - High-rated restaurants
 
 ## ❓ Questions Answered
-- What are the most popular cuisines served throughout the dataset?
-- What are the top 5 most popular restaurant chains in India in terms of ratings given, considering restaurants with `rating_count >= 100`?
-- Which restaurant chains have the maximum number of branches?
-- What are the top 10 cities as per the number of restaurants listed?
-- What are the top 5 most popular restaurant chains in India?
-- Which city has the least expensive restaurants in terms of average cost?
-- How many cities/sub-regions have Swiggy restaurants listed?
-- Which city provides the best value for money based on high average rating and relatively low average cost?
-- Which cuisines have the highest average rating?
-- Which restaurants have a rating of at least 4.5 and more than 1,000 ratings?
+- Q1: How many restaurants are listed per city?
+- Q2: What are the most popular cuisines across India?
+- Q3: Which restaurant chains have the most branches?
+- Q4: Top 5 cities with highest average restaurant rating?
+- Q5: What is the average cost for two across cities?
+- Q6: Which cuisines have the highest average rating?
+- Q7: Restaurants with rating above 4.5 and more than 1000 ratings
+- Q8: Business insight — which city has best value for money?
+- (high rating, low cost)
+  
 
 ## 🔎 Key SQL Results
 
